@@ -1,5 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
 streamlit>=1.35,<2
-torch>=2.4,<3
+torch==2.11.0+cpu; sys_platform == "linux" and platform_machine == "x86_64"
+torch>=2.4,<3; sys_platform != "linux" or platform_machine != "x86_64"
 transformers>=4.45,<5
 sentencepiece
 numpy
