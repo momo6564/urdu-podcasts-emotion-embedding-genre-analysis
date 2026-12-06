@@ -1,0 +1,24 @@
+{
+    "encoder": "FacebookAI/xlm-roberta-base",
+    "input_dim": 768,
+    "hidden_dims": [
+        256,
+        128
+    ],
+    "dropout": 0.3,
+    "num_classes": 7,
+    "classes": [
+        "neutral",
+        "anger",
+        "happy",
+        "sad",
+        "fear",
+        "surprise",
+        "disgust"
+    ],
+    "max_length": 128,
+    "batch_size": 16,
+    "pooling": "attention_mask_mean",
+    "normalization": "l2_center_l2",
+    "selected_model": "qwen_Combined_123"
+}
